@@ -1,0 +1,19 @@
+remote_theme: just-the-docs/just-the-docs
+
+title: Batch Video Maker
+description: Documentation for Batch Video Maker — make local social videos from prepared images, captions, narration, and music.
+url: "https://3thousand30.github.io"
+baseurl: "/batchvideomaker-docs"
+
+color_scheme: light
+nav_sort: order
+logo: "assets/images/logo.png"
+
+aux_links:
+  "3thousand30": "https://3thousand30.com"
+
+aux_links_new_tab: true
+
+footer_content: >
+  &copy; 2026 <a href="https://3thousand30.com">3thousand30</a> &mdash;
+  <a href="mailto:hello@3thousand30.com?subject=Batch%20Video%20Maker%20support">Support</a>
