@@ -4,7 +4,7 @@ Batch Video Maker turns prepared images, captions, and optional music into finis
 
 ## Try the installed demo
 
-The installer places a ready-to-run `BVM-demo` folder in your Windows Videos folder:
+Select **Try demo** in the app to prepare and open the ready-to-run `BVM-demo` folder in your Windows Videos folder if it is not already present:
 
 ```text
 Videos\BVM-demo\

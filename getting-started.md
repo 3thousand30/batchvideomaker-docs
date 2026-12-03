@@ -8,7 +8,7 @@ nav_order: 2
 
 ## Try the included demo
 
-The installer creates `BVM-demo` in your Windows Videos folder when that folder does not already exist. In BVM, select **Try demo** beside **Source**. It loads folder-based and named-file examples together so you can inspect a real batch. An existing `BVM-demo` folder is preserved, so it may contain an older version of the examples.
+In BVM, select **Try demo** beside **Source**. When needed, BVM creates a `BVM-demo` folder in your Windows Videos folder, then loads folder-based and named-file examples together so you can inspect a real batch. Some installers may create the folder earlier. An existing `BVM-demo` folder is preserved, so it may contain an older version of the examples.
 
 ## Make a first batch
 
