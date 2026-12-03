@@ -4,11 +4,11 @@ title: Home
 nav_order: 1
 ---
 
-# Batch Video Maker
+# Batch Generate Video
 
-**Batch Video Maker** turns prepared images, captions, recorded narration, and music into multiple local social-video MP4s in one run. Nothing needs to be uploaded for the normal workflow, and source files remain untouched.
+**Batch Generate Video** turns prepared images, captions, recorded narration, and music into multiple local social-video MP4s in one run. Nothing needs to be uploaded for the normal workflow, and source files remain untouched.
 
-Use one source folder. BVM automatically recognises video subfolders and named image groups in that same location, so a single batch can contain many videos without a spreadsheet or timeline editor.
+Use one source folder. BGV automatically recognises video subfolders and named image groups in that same location, so a single batch can contain many videos without a spreadsheet or timeline editor.
 
 [Get it on Microsoft Store](https://apps.microsoft.com/detail/9MVGDGPTDRCX){: .btn .btn-blue }
 

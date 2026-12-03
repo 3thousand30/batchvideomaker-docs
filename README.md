@@ -1,6 +1,6 @@
-# Batch Video Maker documentation
+# Batch Generate Video documentation
 
-Batch Video Maker turns prepared images, captions, and optional music into finished local MP4 videos. Choose one source folder: BVM automatically recognizes both supported layouts, even when they are mixed together. If you choose cloud narration, the narration text is sent to your selected provider.
+Batch Generate Video turns prepared images, captions, and optional music into finished local MP4 videos. Choose one source folder: BGV automatically recognizes both supported layouts, even when they are mixed together. If you choose cloud narration, the narration text is sent to your selected provider.
 
 ## Try the installed demo
 
@@ -12,7 +12,7 @@ Videos\BVM-demo\
   Folder with named files example\
 ```
 
-In the app, select **Try demo** beside Source. It loads both examples so you can inspect the resulting videos in one batch. The first example has two video folders and their own small original music beds. The second has no music, so it demonstrates choosing a shared **Music library** in BVM.
+In the app, select **Try demo** beside Source. It loads both examples so you can inspect the resulting videos in one batch. The first example has two video folders and their own small original music beds. The second has no music, so it demonstrates choosing a shared **Music library** in BGV.
 
 ## Folders inside
 
@@ -34,9 +34,9 @@ My batch\
     narration.mp3
 ```
 
-`script.txt` supplies one non-empty line per image, in image order. Alternatively, pair each image with a same-named `.txt` file, such as `01.jpg` and `01.txt`. Add `narration.mp3` when you have a recorded voice-over for the whole video. It plays from the start and BVM extends the slide holds evenly if needed, so no spoken ending is cut off. `music.mp3` is the optional background bed; it can be present with or without narration.
+`script.txt` supplies one non-empty line per image, in image order. Alternatively, pair each image with a same-named `.txt` file, such as `01.jpg` and `01.txt`. Add `narration.mp3` when you have a recorded voice-over for the whole video. It plays from the start and BGV extends the slide holds evenly if needed, so no spoken ending is cut off. `music.mp3` is the optional background bed; it can be present with or without narration.
 
-If `narration.mp3` is present, BVM uses it instead of generated text-to-speech for that video. The `.txt` captions are still available for on-screen text. This lets one batch mix recorded narration, text-to-speech, and silent videos without extra modes.
+If `narration.mp3` is present, BGV uses it instead of generated text-to-speech for that video. The `.txt` captions are still available for on-screen text. This lets one batch mix recorded narration, text-to-speech, and silent videos without extra modes.
 
 ### Use `video.yaml` for exact timing
 
@@ -72,9 +72,9 @@ My named batch\
   video-2.txt
 ```
 
-`video-1-01.jpg` and `video-1-02.jpg` become the video named `video-1`. `video-1.txt` supplies its captions, one non-empty line per slide. Add `video-1-narration.mp3` for its recorded voice-over and `video-1-music.mp3` for its background bed. You can also select **Music library** in BVM to use one track, rotate tracks, or assign one at random.
+`video-1-01.jpg` and `video-1-02.jpg` become the video named `video-1`. `video-1.txt` supplies its captions, one non-empty line per slide. Add `video-1-narration.mp3` for its recorded voice-over and `video-1-music.mp3` for its background bed. You can also select **Music library** in BGV to use one track, rotate tracks, or assign one at random.
 
-Both arrangements work in the same selected source. For example, a source can contain `client-a\` and `client-b\` video folders alongside `promo-01.jpg`, `promo-02.jpg`, and `promo.txt`; BVM lists all three videos together.
+Both arrangements work in the same selected source. For example, a source can contain `client-a\` and `client-b\` video folders alongside `promo-01.jpg`, `promo-02.jpg`, and `promo.txt`; BGV lists all three videos together.
 
 ## Cloud narration (optional)
 
@@ -88,7 +88,7 @@ Speech**, plus a custom OpenAI-compatible text-to-speech endpoint. OpenRouter's
 voice and model must be a supported pair; its current catalog can change, so
 confirm both in your OpenRouter account before a batch.
 
-BVM stores API keys separately from profile settings using Windows DPAPI. Keys
+BGV stores API keys separately from profile settings using Windows DPAPI. Keys
 are not shown after saving, logged, or included in exported source folders.
 When cloud narration is enabled, the text of each caption/narration line is sent
 to the provider you selected to generate its audio. Images, source folders, and

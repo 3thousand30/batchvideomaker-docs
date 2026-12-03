@@ -6,7 +6,7 @@ nav_order: 3
 
 # Source Layouts
 
-BVM supports both layouts below in the same selected source folder.
+BGV supports both layouts below in the same selected source folder.
 
 ## One video per subfolder
 
@@ -49,7 +49,7 @@ The part before the final image number is the video name. Here, `video-1-01.jpg`
 
 Add `video.yaml` to a video subfolder when you need exact image order, explicit slide durations, a fixed aspect, or explicitly named music or narration. This is the recommended layout for an end card or a precise two-slide video.
 
-To create one from a video folder, select the video in BVM and choose **Generate YAML** in Preview. Set slide durations or leave them blank for automatic timing. BVM creates a new `video.yaml` containing the detected image order, text and source audio references; it leaves existing source files and manifests untouched. The generator works when each video has its own folder. It does not support groups of numbered images in a shared folder, such as `holiday-01.jpg` and `holiday-02.jpg`. Edit the resulting YAML to change its text or slide order.
+To create one from a video folder, select the video in BGV and choose **Generate YAML** in Preview. Set slide durations or leave them blank for automatic timing. BGV creates a new `video.yaml` containing the detected image order, text and source audio references; it leaves existing source files and manifests untouched. The generator works when each video has its own folder. It does not support groups of numbered images in a shared folder, such as `holiday-01.jpg` and `holiday-02.jpg`. Edit the resulting YAML to change its text or slide order.
 
 ```yaml
 aspect: '9:16'
@@ -63,10 +63,10 @@ slides:
     seconds: 1.5
 ```
 
-All filenames are relative to the video folder. List slides in their intended playback order; filenames do not need to sort in that order. `image` is required. `text` is optional: an empty string produces no generated speech for that slide, which is useful for a visual end card. Background music and any full-video recorded narration can still be heard. `seconds` is optional; when present BVM uses it as the slide hold, clamped to the supported 1.2–12 second range. If generated narration needs more room, BVM extends that slide rather than cutting speech off. Delivery tags in the example are provider-specific; use them only with a compatible TTS model.
+All filenames are relative to the video folder. List slides in their intended playback order; filenames do not need to sort in that order. `image` is required. `text` is optional: an empty string produces no generated speech for that slide, which is useful for a visual end card. Background music and any full-video recorded narration can still be heard. `seconds` is optional; when present BGV uses it as the slide hold, clamped to the supported 1.2–12 second range. If generated narration needs more room, BGV extends that slide rather than cutting speech off. Delivery tags in the example are provider-specific; use them only with a compatible TTS model.
 
 `music` and `narration` are optional and name files in the same folder. `aspect` may be `'9:16'`, `'1:1'`, or `'16:9'`.
 
-The manifest overrides the normal folder convention for that video: its slide list, text, duration, aspect, and named audio are the source of truth. Keep `script.txt` only if you want a convenient editable copy of the narration; BVM does not merge it with a manifest.
+The manifest overrides the normal folder convention for that video: its slide list, text, duration, aspect, and named audio are the source of truth. Keep `script.txt` only if you want a convenient editable copy of the narration; BGV does not merge it with a manifest.
 
 The installed demo's `Folder in folder example\video-1\video.yaml` is a ready-to-run two-slide example.

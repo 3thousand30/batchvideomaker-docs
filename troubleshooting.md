@@ -16,7 +16,7 @@ Use one non-empty line per image in `script.txt`, or pair each image with a same
 
 ## Recorded narration failed
 
-Confirm the file is named `narration.mp3` in a video folder or `video-name-narration.mp3` in a named group. Try playing it in Windows Media Player. BVM reports the affected video and the decoder reason in the activity log when Windows cannot read the source audio.
+Confirm the file is named `narration.mp3` in a video folder or `video-name-narration.mp3` in a named group. Try playing it in Windows Media Player. BGV reports the affected video and the decoder reason in the activity log when Windows cannot read the source audio.
 
 ## Text-to-speech is not heard
 

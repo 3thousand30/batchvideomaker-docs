@@ -8,7 +8,7 @@ nav_order: 2
 
 ## Try the included demo
 
-In BVM, select **Try demo** beside **Source**. When needed, BVM creates a `BVM-demo` folder in your Windows Videos folder, then loads folder-based and named-file examples together so you can inspect a real batch. Some installers may create the folder earlier. An existing `BVM-demo` folder is preserved, so it may contain an older version of the examples.
+In BGV, select **Try demo** beside **Source**. When needed, BGV creates a `BVM-demo` folder in your Windows Videos folder, then loads folder-based and named-file examples together so you can inspect a real batch. Some installers may create the folder earlier. An existing `BVM-demo` folder is preserved, so it may contain an older version of the examples.
 
 ## Make a first batch
 
@@ -20,6 +20,6 @@ In BVM, select **Try demo** beside **Source**. When needed, BVM creates a `BVM-d
 6. Choose an **Output** folder, then select a video and inspect a real Start or End frame in **Preview**. Optionally select **Generate YAML** for a video folder to set per-image durations and save its current source layout.
 7. Select **Make videos**. You can cancel an active batch; completed videos remain available in the output folder.
 
-Each output is a new H.264/AAC MP4. BVM does not overwrite source images, text, narration, or music.
+Each output is a new H.264/AAC MP4. BGV does not overwrite source images, text, narration, or music.
 
 For a large batch, test one representative source folder first and listen to the completed audio before processing everything.
