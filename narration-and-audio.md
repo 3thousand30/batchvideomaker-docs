@@ -20,7 +20,7 @@ Turn on **Text-to-speech** in the **Voice** tab to read source caption text wher
 
 You can also configure a Cloud API profile through the key icon in the app header. BVM offers presets for ElevenLabs, OpenAI, OpenRouter, Azure Speech, and a compatible custom endpoint. You provide the key, model, voice, and endpoint details. Test a profile before a batch.
 
-Cloud TTS sends only the narration text to the provider you choose to create the audio. Images, output video, and normal source-folder data remain on your PC. API keys are protected with Windows DPAPI and are not shown in the app after saving.
+Cloud TTS sends the narration text, selected request settings, and API credentials to the provider you choose to create the audio. Images, output video, and normal source-folder data remain on your PC. API keys are protected with Windows DPAPI and are not shown in the app after saving.
 
 ## Music
 

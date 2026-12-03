@@ -14,7 +14,7 @@ In BVM, select **Try demo** beside **Source**. When needed, BVM creates a `BVM-d
 
 1. Select **Browse** beside **Source**, then choose your source folder.
 2. Check the **Videos** list. Items with images are ready; any source issues appear as warnings.
-3. In **Style**, choose the output aspect, crop or fit, motion, and cross-fade.
+3. In **Preview → Output**, choose the output aspect. In **Style**, choose crop or fit, motion, and cross-fade.
 4. In **Captions**, choose whether source text appears on screen and where it is placed.
 5. In **Voice**, keep text-to-speech off, choose a Windows voice, or select a saved Cloud API profile. A detected `narration.mp3` is used automatically for its own video.
 6. Choose an **Output** folder, then select a video and inspect a real Start or End frame in **Preview**. Optionally select **Generate YAML** for a video folder to set per-image durations and save its current source layout.
