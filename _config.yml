@@ -10,6 +10,7 @@ nav_sort: order
 logo: "assets/images/logo.png"
 
 aux_links:
+  "Get on Microsoft Store": "https://apps.microsoft.com/detail/9MVGDGPTDRCX"
   "3thousand30": "https://3thousand30.com"
 
 aux_links_new_tab: true

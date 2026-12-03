@@ -10,6 +10,8 @@ nav_order: 1
 
 Use one source folder. BVM automatically recognises video subfolders and named image groups in that same location, so a single batch can contain many videos without a spreadsheet or timeline editor.
 
+[Get it on Microsoft Store](https://apps.microsoft.com/detail/9MVGDGPTDRCX){: .btn .btn-blue }
+
 ## How it works
 
 1. **Choose a source** — select the folder that contains your video folders and/or named image groups.
